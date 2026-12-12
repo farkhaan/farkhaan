@@ -12,7 +12,7 @@ I work with data to answer practical questions — from reproducible analytics a
 
 **Based in Ingolstadt, Germany** · Open to working-student and internship opportunities in Data Science / Data Analytics
 
-[About](#about-me) · [Tech stack](#toolbox) · [Public projects](#featured-public-projects) · [Other work](#academic--collaborative-work) · [Connect](#lets-connect)
+[About](#about-me) · [Tech stack](#toolbox) · [Other work](#academic--collaborative-work) · [Connect](#lets-connect)
 
 </div>
 
@@ -46,42 +46,6 @@ My interests include applied machine learning, analytics engineering, business i
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-## Featured public projects
-
-These are the two public repositories currently available on my GitHub profile.
-
-<details open>
-<summary><strong>From Last-Mile Delays to Repeat Purchase</strong> · SQL + Python analytics</summary>
-
-[![Open repository](https://img.shields.io/badge/Explore_repository-Last--Miles--Delays--To--Churn-181717?style=flat-square&logo=github)](https://github.com/farkhaan/Last-Miles-Delays-To-Churn)
-
-An observational analysis using the Olist Brazilian marketplace dataset to investigate how first-delivered-order delays relate to customer review scores and repeat purchasing.
-
-- Built a reproducible **SQL/Python pipeline** with source code, tests, reports, and generated outputs.
-- Estimated adjusted associations and evaluated predictive models using a **chronological holdout**.
-- Explored review text with keyword indicators and built voucher scenarios under explicit assumptions.
-- Documented key limitations: adjusted associations are observational, text flags are not a validated sentiment classifier, and voucher scenarios are not measured intervention effects.
-
-**Technologies:** Python · SQL · pandas · data analysis · statistical modelling
-
-</details>
-
-<details open>
-<summary><strong>Car Price Prediction — End-to-End ML Pipeline</strong> · Machine learning</summary>
-
-[![Open repository](https://img.shields.io/badge/Explore_repository-ML--University--Project-181717?style=flat-square&logo=github)](https://github.com/farkhaan/ML-University-Project)
-
-A supervised regression project predicting used-car prices from approximately **8,000 listings**, developed as part of the Hands-on Machine Learning and Data Science course at KU Eichstätt-Ingolstadt.
-
-- Created **three custom scikit-learn transformers** for domain-specific preprocessing and feature engineering.
-- Built a complete preprocessing and modelling pipeline, including imputation, encoding, scaling, and model comparison.
-- Compared six regression approaches; the best test result was **R² ≈ 0.69** with HistGradientBoosting.
-- Used cross-validation and documented the generalisation gap between training and test performance.
-
-**Technologies:** Python · pandas · NumPy · scikit-learn · Jupyter Notebook
-
-</details>
 
 ## Academic & collaborative work
 
