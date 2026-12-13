@@ -1,145 +1,123 @@
-<div align="center">
+ <div align="center">
 
 # Farkhan Mustafazade
 
-### Data Science · Business Analytics · Applied Machine Learning
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Data+Science+Student;Exploring+data+and+more!;Building+anything+you+need.;Sleep+deprived+and+dehydrated+:(" alt="Typing SVG" />
 
-I work with data to answer practical questions — from reproducible analytics and machine-learning pipelines to AI-powered applications.
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-farkhan.live-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://farkhan.live)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farkhan-mustafazade/)
-[![GitHub](https://img.shields.io/badge/GitHub-farkhaan-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/farkhaan)
+<a href="https://farkhan.live">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/farkhan-mustafazade/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:farkhan.mustafazade@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-**Based in Ingolstadt, Germany** · Open to working-student and internship opportunities in Data Science / Data Analytics
-
-[About](#about-me) · [Tech stack](#toolbox) · [Other work](#academic--collaborative-work) · [Connect](#lets-connect)
+📍 Ingolstadt, Germany · Open to Data Science & Analytics opportunities
 
 </div>
 
 ---
 
-## About me
+### `$ whoami`
 
-I'm a **B.Sc. Data Science (Business Analytics) student at the Catholic University of Eichstätt-Ingolstadt**, expecting to graduate in 2027. I enjoy working across the data lifecycle: exploring and preparing data, building reliable pipelines, evaluating models, and turning analysis into useful applications.
+Someone who likes asking questions, finding patterns, and making data tell a story.
+From exploring messy datasets to building machine learning models and applications, I'm interested in the process of turning ideas into something useful.
+Always experimenting, learning, and generating things that solve real problems.
 
-My interests include applied machine learning, analytics engineering, business intelligence, and practical AI systems. I value reproducible work, clear evaluation, and being explicit about what the data can — and cannot — tell us.
+---
 
-## Toolbox
+### `$ tech --stack`
 
-**Languages & querying**  
+**Languages**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 
-**Data science & machine learning**  
+**Data & Machine Learning**
+
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-**Backend, analytics & tools**  
+**Development & Tools**
+
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## Academic & collaborative work
+---
 
-The projects below were part of university or internship work. They are included to show the broader range of problems I've worked on; they are not linked as public repositories here.
+### `$ ls ./projects`
 
 <details>
-<summary><strong>Offline RAG Chatbot for KU Data Science Advising</strong> · Apr–Jul 2026</summary>
+<summary><b>🤖 Offline RAG Chatbot — Academic Advising</b></summary>
 
-A retrieval-augmented chatbot designed to support students with Data Science academic advising.
+- Benchmarked locally hosted Qwen3 models for university academic advising.
+- 88% Bachelor's and 92% Master's evaluation accuracy.
+- Tested out-of-scope refusal performance.
 
-- Led research and empirical benchmarking for the chatbot.
-- Contributed Bachelor’s and Master’s evaluation sets and compared Qwen3 models served locally through **vLLM**.
-- Reported **88% Bachelor’s accuracy** with Qwen3-30B and **92% Master’s accuracy** with Qwen3-4B.
-- The tested out-of-scope refusal questions achieved **100%** in the evaluation.
-
-**Technologies:** RAG · Qdrant · BGE-M3 · vLLM · PostgreSQL · Qwen3
+`Python` `RAG` `Qdrant` `BGE-M3` `vLLM` `Qwen3`
 
 </details>
 
 <details>
-<summary><strong>AI-Assisted Chemical Synthesis Analytics</strong> · May–Jul 2026</summary>
+<summary><b>🧪 AI-Assisted Chemical Synthesis Analytics</b></summary>
 
-A collaborative data science project analysing experimental records and benchmarking machine-learning models for material-property prediction.
+- Applied machine learning to material-property prediction.
+- Achieved cross-validated R² scores of 0.61 and 0.62.
+- Contributed to an AI assistant for natural-language analytics.
 
-- Contributed to models predicting material properties.
-- Achieved cross-validated **R² scores of 0.61 and 0.62** on two prediction tasks.
-- Helped develop an AI assistant connecting natural-language questions with analytics tools and model predictions.
-
-**Technologies:** Python · pandas · scikit-learn · Generative AI
+`Python` `Pandas` `Scikit-learn` `Generative AI`
 
 </details>
 
 <details>
-<summary><strong>Data Science Internship — HAMD</strong> · Apr–Aug 2026</summary>
+<summary><b>💻 Data Science Internship — HAMD</b></summary>
 
-Contributed to a mental-health assistance platform and its supporting analytics workflows.
+- Developed a FastAPI chatbot backend.
+- Built Google Analytics 4 ETL pipelines.
+- Worked on feedback analytics and React/TypeScript integration.
 
-- Developed a Python **FastAPI** Q/A chatbot service with chat, feedback, and health-check endpoints.
-- Implemented safety-aware logic including intent handling, sentiment/distress labels, crisis-first routing, exercise recommendations, and session state.
-- Built a **GA4 ETL pipeline** and structured feedback exports to support product usage analysis and monitoring.
-- Explored React and TypeScript integration through a chat widget connected to backend APIs and GA event tracking.
-
-**Technologies:** Python · FastAPI · SQLite · React · TypeScript · Google Analytics 4
-
-</details>
-
-## Experience & education
-
-- **B.Sc. Data Science (Business Analytics)** — Catholic University of Eichstätt-Ingolstadt, Germany · 2024–2027 (expected)
-- **Data Science Intern** — HAMD (formed by GDEXA) · Apr–Aug 2026
-- **B.Sc. Information Technology** — ADA University, Azerbaijan · Foundation year completed, 2023–2024
-
-## A little more about me
-
-<details>
-<summary><strong>Topics I'm interested in</strong></summary>
-
-- Applied machine learning and thoughtful model evaluation
-- Data analytics, business intelligence, and communicating insights
-- Data pipelines and analytics engineering
-- Retrieval-augmented generation and practical AI assistants
-- Building reliable APIs around data-driven applications
-
-</details>
-
-<details>
-<summary><strong>Certifications</strong></summary>
-
-- Explore Emerging Tech — IBM SkillsBuild, Oct 2026
-- Data Analytics Essentials — Cisco Networking Academy, Oct 2026
-- Google Analytics Certification — Google Digital Academy, Jul 2026
-- SQL (Advanced) — HackerRank, Apr 2026
-- Data-Informed Strategic Thinking for Senior Analysts and Data Scientists — LinkedIn Learning, Nov 2025
-
-</details>
-
-<details>
-<summary><strong>Languages</strong></summary>
-
-- Azerbaijani — Native
-- Russian — Native
-- English — C1 (full professional proficiency)
-- German — A2 (actively improving)
+`Python` `FastAPI` `React` `TypeScript` `GA4`
 
 </details>
 
 ---
 
+### `$ cat experience.txt`
+
+🎓 **B.Sc. Data Science (Business Analytics)**
+
+Catholic University of Eichstätt-Ingolstadt · 2024–2027
+
+💼 **Data Science Intern**
+
+HAMD · April–August 2026
+
+---
+
 <div align="center">
 
-## Let's connect
+### `$ echo "Let's connect!"`
 
-Interested in data science, analytics, or building useful data products together?
+*Curious minds, messy data, and useful ideas. Always open to connecting.*
 
-**[Portfolio](https://farkhan.live) · [LinkedIn](https://www.linkedin.com/in/farkhan-mustafazade/) · [Email](mailto:farkhan.mustafazade@gmail.com)**
+<a href="https://farkhan.live">Portfolio</a> ·
+<a href="https://www.linkedin.com/in/farkhan-mustafazade/">LinkedIn</a> ·
+<a href="mailto:farkhan.mustafazade@gmail.com">Email</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=farkhaan&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
